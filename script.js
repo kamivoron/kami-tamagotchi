@@ -599,7 +599,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { file: 'music/446.m4a', title: 'cry for me (ironmouse)' },
         { file: 'music/447.m4a', title: 'birdbrain (ok glass feat. kasane teto)' },
         { file: 'music/448.m4a', title: 'pppp (tak feat. hatsune miku, kasane teto)' },
-        { file: 'music/449.m4a', title: 'demon's shot (aiobahn +81 feat. demonrice, ost pukey goddess shot trick)' },
+        { file: 'music/449.m4a', title: 'demon\'s shot (aiobahn +81 feat. demonrice, ost pukey goddess shot trick)' },
         { file: 'music/450.m4a', title: 'слава боссу (5opka)' },
         { file: 'music/451.m4a', title: 'xxl (5opka, mellsher)' },
         { file: 'music/452.m4a', title: 'дай мне всё (5opka)' },
